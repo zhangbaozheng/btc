@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/*.sqlite
+data/*.tmp
+data/coinmetrics.csv
+data/quotes.jsonl
+test-results/
+playwright-report/
+.env

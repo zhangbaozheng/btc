@@ -1,0 +1,2 @@
+{"syncedAt":"2026-12-17T13:43:34.641Z","version":"94aa84496400e289","source":"Coin Metrics · IssTotNtv / PriceUSD / FeeTotNtv","rows":6351,"mapping":{"date":"time","price_usd":"PriceUSD","issuance_btc":"IssTotNtv","fees_btc":"FeeTotNtv"}}
+{"syncedAt":"2026-12-17T13:58:55.375Z","version":"8689f459cdd27a93","source":"Coin Metrics Community API · IssTotNtv / PriceUSD / FeeTotNtv","rows":6557,"mapping":{"date":"time","price_usd":"PriceUSD","issuance_btc":"IssTotNtv","fees_btc":"FeeTotNtv"}}
