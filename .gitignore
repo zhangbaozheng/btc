@@ -3,7 +3,10 @@ dist/
 data/*.sqlite
 data/*.tmp
 data/coinmetrics.csv
+data/community.json
 data/quotes.jsonl
+data/sync.jsonl
+work-cm-tree.json
 test-results/
 playwright-report/
 .env
